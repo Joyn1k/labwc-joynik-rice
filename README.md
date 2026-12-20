@@ -12,4 +12,4 @@
 11. pavucontrol
 12. alacritty
 # Также - необходимо отредактировать файлы в соответствии с вашими путями и предпочтениями.
-![описание](https://github.com/твой-логин/твой-репозиторий/blob/main/images/my-image.png?raw=true)
+![Пример]([https://github.com/твой-логин/твой-репозиторий/blob/main/images/my-image.png?raw=true](https://raw.githubusercontent.com/Joyn1k/labwc-joynik-rice/main/ricelabwcgentoo))
