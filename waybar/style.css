@@ -1,0 +1,53 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "DejaVu Sans Mono", monospace;
+    font-size: 13px;
+    min-height: 0;
+}
+
+window#waybar {
+    background: #1f1e1e;
+    color: #d57901;
+    border-bottom: 2px solid #d57901;
+}
+
+#taskbar button:hover {
+    background: #ffffff;
+    color: #1f1e1e;
+}
+
+#pulseaudio:hover {
+    background: transparent;
+    color: #d57901;
+}
+
+#clock:hover {
+    background: transparent;
+    color: #d57901;
+}
+
+#tray button:hover {
+    background: transparent;
+    color: #ffffff;
+}
+
+button:hover {
+    background: transparent;
+}
+
+#pulseaudio, #clock {
+    padding: 0 7px;
+    border: none;
+    color: #ffffff;
+}
+
+#pulseaudio.muted {
+    color: #aa5555;
+}
+
+#clock {
+    font-weight: bold;
+    margin-right: 5px;
+    color: #ffffff;
+}

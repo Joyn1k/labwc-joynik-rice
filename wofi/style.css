@@ -1,0 +1,85 @@
+window {
+    background-color: #2e2e2e;
+    color: #f0f0f0;
+    border: 2px solid #ff8c00;
+    border-radius: 0px;
+    font-family: "DejaVu Sans Mono", monospace;
+    font-size: 13px;
+}
+
+#outer-box {
+    margin: 2px;
+    background-color: #2e2e2e;
+}
+
+#input {
+    margin: 10px;
+    padding: 8px 12px;
+    background-color: #3a3a3a;
+    color: #f0f0f0;
+    border: 1px solid #4a4a4a;
+    border-radius: 0px;
+    font-size: 13px;
+}
+
+#input:focus {
+    border-color: #ff8c00;
+}
+
+#inner-box {
+    margin: 0px 10px 10px 10px;
+    background-color: #2e2e2e;
+}
+
+#entry {
+    margin: 2px 0px;
+    padding: 5px 8px;
+    background-color: transparent;
+    color: #a36f00;
+    border-radius: 0px;
+}
+
+#entry:selected {
+    background-color: #4f4f4f;
+    color: #ff0000;
+    border-left: 3px solid #ff8c00;  
+}
+
+#text {
+    margin: 0px;
+}
+
+#text:selected {
+    color: #ffffff;
+}
+
+#img {
+    margin: 0px 10px 0px 0px;
+}
+
+#category {
+    margin: 5px 10px;
+    color: #888888;
+}
+
+#category:selected {
+    background-color: #4f4f4f;
+    color: #ffffff;
+    border-left: 3px solid #ff8c00;
+}
+
+#scrollbar {
+    background-color: #2e2e2e;
+    border: none;
+}
+
+#scrollbar slider {
+    background-color: #4a4a4a;
+    border: none;
+    min-width: 8px;
+    border-radius: 0px;
+}
+
+#scrollbar slider:hover {
+    background-color: #ff8c00; 
+}
