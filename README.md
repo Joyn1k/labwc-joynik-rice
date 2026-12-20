@@ -13,3 +13,4 @@
 12. alacritty
 # Также - необходимо отредактировать файлы в соответствии с вашими путями и предпочтениями.
 ![Пример](https://raw.githubusercontent.com/Joyn1k/labwc-joynik-rice/main/ricelabwcgentoo)
+Конфиг хранится в: ~/.config/labwc/
